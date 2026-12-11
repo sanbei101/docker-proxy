@@ -7,7 +7,7 @@
     "build": "rolldown -c rolldown.config.ts"
   },
   "dependencies": {
-    "hono": "^5.0.0"
+    "hono": "^5.0.1"
   },
   "devDependencies": {
     "@hono/node-server": "^2.1.11",
