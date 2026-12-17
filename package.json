@@ -10,7 +10,7 @@
     "hono": "^5.0.3"
   },
   "devDependencies": {
-    "@hono/node-server": "^2.1.12",
+    "@hono/node-server": "^2.1.13",
     "@types/node": "^26.6.12",
     "oxfmt": "^0.83.0",
     "rolldown": "^1.5.0",
