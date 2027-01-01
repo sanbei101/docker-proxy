@@ -9,12 +9,12 @@ importers:
   .:
     dependencies:
       hono:
-        specifier: ^5.0.6
-        version: 5.0.6
+        specifier: ^5.0.7
+        version: 5.0.7
     devDependencies:
       '@hono/node-server':
         specifier: ^2.2.0
-        version: 2.2.0(hono@5.0.6)
+        version: 2.2.0(hono@5.0.7)
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -731,8 +731,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@5.0.6:
-    resolution: {integrity: sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ==}
+  hono@5.0.7:
+    resolution: {integrity: sha512-YZ0M/t5liB3gN9ik2qzVucEixBVRT/Yv3RL4WrQH+LHD1Bkxk3GKaHJ+eAj+4LtLq+2rA1Ce2tsaO2pNW3e5nQ==}
     engines: {node: '>=22.12.0'}
 
   lightningcss-android-arm64@1.33.0:
@@ -1064,9 +1064,9 @@ snapshots:
   '@esbuild/win32-x64@0.27.3':
     optional: true
 
-  '@hono/node-server@2.2.0(hono@5.0.6)':
+  '@hono/node-server@2.2.0(hono@5.0.7)':
     dependencies:
-      hono: 5.0.6
+      hono: 5.0.7
 
   '@jridgewell/resolve-uri@3.1.2': {}
 
@@ -1378,7 +1378,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@5.0.6: {}
+  hono@5.0.7: {}
 
   lightningcss-android-arm64@1.33.0:
     optional: true
